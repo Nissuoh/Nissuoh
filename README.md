@@ -8,7 +8,7 @@
 
 </div>
 
-I'm building two things: **Skipper**, an open-source team app for Claude Code, and [SAMI](https://sami-agent.com), a desktop IDE where a council of AI models votes on every stage before code ships.
+I'm building two things: [**Skipper**](https://github.com/skipper-organisation), an open-source team app for Claude Code, and [SAMI](https://sami-agent.com), a desktop IDE where a council of AI models votes on every stage before code ships.
 AI models can write code. The hard part is trusting it: in SAMI a council votes, in Skipper a person gives the final approval.
 I'm also studying AI Engineering at Masterschool.
 
@@ -37,8 +37,9 @@ I'm also studying AI Engineering at Masterschool.
 - **Limits and a final say.** Resource limits per machine and account. A person gives the final approval.
 - **Native and open.** Rust with egui, for Windows, MIT license. Skipper makes no model calls itself.
 
-**Status:** in development. The repository opens with the first release.
+**Status:** in development. Skipper lives in its own organization, [skipper-organisation](https://github.com/skipper-organisation). The documentation is open in [skipper-organisation/skipper](https://github.com/skipper-organisation/skipper); the source follows with the first release.
 
+[![GitHub: skipper-organisation](https://img.shields.io/badge/GitHub-skipper--organisation-0B6B60?style=flat-square&logo=github&logoColor=white&labelColor=17404F)](https://github.com/skipper-organisation)
 [![Discord: join](https://img.shields.io/badge/Discord-join-0B6B60?style=flat-square&logo=discord&logoColor=white&labelColor=17404F)](https://discord.gg/9kggrpKCvQ)
 [![X: @Skipper_OS](https://img.shields.io/badge/X-@Skipper__OS-0B6B60?style=flat-square&logo=x&logoColor=white&labelColor=17404F)](https://x.com/Skipper_OS)
 
