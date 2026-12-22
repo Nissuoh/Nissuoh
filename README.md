@@ -1,7 +1,6 @@
 <p>
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/hero-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/hero-narrow-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/hero-narrow-dark.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/hero-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/hero-dark.svg">
   <img src="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/hero-light.svg" width="100%" alt="Nissuoh. AI you can build, direct and trust. Three tools that keep people in charge: EasyLabs, Skipper and SAMI. One line runs through the picture: it falls like a learning curve, climbs like a route and closes to a ring of ten votes, nine yes and one veto.">
@@ -15,8 +14,7 @@ AI models can write code. The hard part is staying in charge of them. I build th
 <p>
 <a href="https://github.com/EasyLabs-Organisation">
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/easylabs-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/easylabs-narrow-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/easylabs-narrow-dark.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/easylabs-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/easylabs-dark.svg">
   <img src="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/easylabs-light.svg" width="100%" alt="EasyLabs: Build it. Put a small AI model together from blocks, train it on your own computer and find out what it has learned. Drawing: a line runs up through three blocks, Embedding, Attention and Output head, and becomes a loss curve that falls as the model learns.">
@@ -33,8 +31,7 @@ First release in preparation · Rust · MIT license · [EasyLabs on GitHub](http
 <p>
 <a href="https://github.com/skipper-organisation">
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/skipper-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/skipper-narrow-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/skipper-narrow-dark.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/skipper-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/skipper-dark.svg">
   <img src="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/skipper-light.svg" width="100%" alt="Skipper: Direct it. You give the order. A team of real Claude Code sessions does the work. You accept each finished task. Drawing: an S-shaped route from your order past three stops, builds, checks and merges, to the point where you accept it.">
@@ -51,8 +48,7 @@ In development · Rust · MIT license · [Skipper on GitHub](https://github.com/
 <p>
 <a href="https://sami-agent.com">
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/sami-dark.svg">
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/sami-narrow-dark.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/sami-narrow-dark.svg">
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/sami-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/sami-dark.svg">
   <img src="https://raw.githubusercontent.com/Nissuoh/Nissuoh/main/assets/sami-light.svg" width="100%" alt="SAMI: Trust it. A council of AI models votes on every stage before code ships. One veto sends the work back. Drawing: a finished stage enters a ring of ten seats around a brain. Nine seats say yes, one says no, and the line turns back.">
