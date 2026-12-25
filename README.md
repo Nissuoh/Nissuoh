@@ -22,9 +22,9 @@ AI models can write code. The hard part is staying in charge of them. I build th
 </a>
 </p>
 
-**EasyLabs** is an open laboratory for small AI models on Windows, and it needs no graphics card. One run proves little, so it compares variants over several seeds and calls one better only if the difference is larger than the spread between the seeds. Every graph, recipe and block is a file you can read.
+**EasyLabs** is an open laboratory for small AI models on Windows, Linux and macOS, and it needs no graphics card. One run proves little, so it compares variants over several seeds and calls one better only if the difference is larger than the spread between the seeds. Every graph, recipe and block is a file you can read.
 
-First release in preparation · Rust · MIT license · [EasyLabs on GitHub](https://github.com/EasyLabs-Organisation)
+[First version](https://github.com/EasyLabs-Organisation/EasyLabs/releases) · Rust · MIT license · [EasyLabs on GitHub](https://github.com/EasyLabs-Organisation/EasyLabs)
 
 <br>
 
